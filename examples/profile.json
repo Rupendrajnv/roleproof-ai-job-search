@@ -1,0 +1,16 @@
+{
+  "name": "Alex Example",
+  "target_titles": ["Motion Designer", "Video Editor", "Multimedia Designer"],
+  "target_locations": ["Singapore", "Germany", "Netherlands", "United Kingdom"],
+  "excluded_locations": ["India"],
+  "needs_sponsorship": true,
+  "allow_remote": true,
+  "max_age_days": 45,
+  "skill_dictionary": ["After Effects", "Premiere Pro", "Blender", "Cinema 4D", "Storyboarding", "Typography", "Motion Graphics", "DaVinci Resolve", "Product Photography"],
+  "evidence": [
+    {"id": "E001", "statement": "Designed animated explainer videos using After Effects and storyboards.", "skills": ["After Effects", "Motion Graphics", "Storyboarding"], "kind": "experience", "confirmed": true},
+    {"id": "E002", "statement": "Edited a fictional product launch film in Premiere Pro.", "skills": ["Premiere Pro"], "kind": "portfolio", "url": "https://example.com/portfolio/product-film", "confirmed": true},
+    {"id": "E003", "statement": "Built a 3D motion study in Blender.", "skills": ["Blender", "Typography"], "kind": "portfolio", "url": "https://example.com/portfolio/motion-study", "confirmed": true},
+    {"id": "E004", "statement": "Cinema 4D experience is not yet confirmed.", "skills": ["Cinema 4D"], "kind": "experience", "confirmed": false}
+  ]
+}

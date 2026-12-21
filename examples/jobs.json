@@ -1,0 +1,57 @@
+[
+  {
+    "company": "Northstar Studio (fictional)",
+    "title": "Motion Designer",
+    "location": "Singapore",
+    "url": "https://example.com/careers/northstar-motion",
+    "description": "We offer visa sponsorship. Relocation assistance is available.\nRequirements: After Effects, Storyboarding and Blender.",
+    "source": "demo",
+    "date_kind": "published",
+    "requirements": [
+      "After Effects",
+      "Storyboarding",
+      "Blender"
+    ],
+    "published_at": "2026-12-20T12:00:00+00:00"
+  },
+  {
+    "company": "Form and Frame (fictional)",
+    "title": "Multimedia Designer",
+    "location": "Berlin, Germany",
+    "url": "https://example.com/careers/form-frame",
+    "description": "Requirements: After Effects, Premiere Pro and Cinema 4D. Visa sponsorship is not available.",
+    "source": "demo",
+    "date_kind": "unknown",
+    "requirements": [
+      "After Effects",
+      "Premiere Pro",
+      "Cinema 4D"
+    ]
+  },
+  {
+    "company": "Signal Media (fictional)",
+    "title": "Video Editor",
+    "location": "Remote",
+    "url": "https://example.com/careers/signal-video",
+    "description": "Edit product videos using Premiere Pro and DaVinci Resolve. Relocation support may be available.",
+    "source": "demo",
+    "date_kind": "unknown",
+    "requirements": [
+      "Premiere Pro",
+      "DaVinci Resolve"
+    ]
+  },
+  {
+    "company": "Glassworks (fictional)",
+    "title": "Motion Designer",
+    "location": "Amsterdam, Netherlands",
+    "url": "https://example.com/careers/glassworks-motion",
+    "description": "We provide visa sponsorship. Some roles: no sponsorship. Requirements include After Effects and Motion Graphics.",
+    "source": "demo",
+    "date_kind": "unknown",
+    "requirements": [
+      "After Effects",
+      "Motion Graphics"
+    ]
+  }
+]

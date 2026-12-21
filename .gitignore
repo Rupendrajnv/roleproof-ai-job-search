@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+*.sqlite*
+data/
+private/
+reports/
+candidate.json
+boards.json
+dist/
+build/
