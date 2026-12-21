@@ -2,6 +2,10 @@
 
 **A job search that shows its work.**
 
+[![Tests](https://github.com/Rupendrajnv/roleproof-ai-job-search/actions/workflows/tests.yml/badge.svg)](https://github.com/Rupendrajnv/roleproof-ai-job-search/actions/workflows/tests.yml) [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](pyproject.toml)
+
+[Quick start](#try-the-demo-in-under-a-minute) · [Example dashboard](docs/demo.html) · [Architecture](docs/architecture.md) · [Competitive research](docs/competitive-review.md) · [Contributing](CONTRIBUTING.md)
+
 Search employer job boards, evaluate visa sponsorship and relocation wording, match your skills and portfolio to roles, prepare evidence-backed application drafts, and track your job hunt. RoleProof is built for a private, explainable workflow with an optional local AI model.
 
 RoleProof is a local-first job search and application review workspace for people who need to know *why* a role is worth pursuing. Instead of treating a keyword score as an interview prediction, it connects each matched requirement to a confirmed claim or project, separates sponsorship from relocation benefits, and stops unverified application packages before approval.
@@ -9,6 +13,8 @@ RoleProof is a local-first job search and application review workspace for peopl
 Version 0.1 is a working Python MVP, not an autonomous bulk application bot. The evidence-based design is particularly useful for international applicants and portfolio-led careers, but the profile schema supports any profession.
 
 ## Try the demo in under a minute
+
+Want a quick look before installing? [Download the example dashboard](https://github.com/Rupendrajnv/roleproof-ai-job-search/raw/refs/heads/main/docs/demo.html) and open it locally in your browser. It contains fictional job listings only.
 
 Python 3.10+ is all you need. Clone and run from the repository root:
 

@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RoleProof — Job search workspace</title>
+    <style>
+    :root{--bg:#f3f4f7;--card:#fff;--ink:#18232e;--muted:#64748b;--line:#e1e6ea;--green:#237a59;--orange:#a7671e;--red:#a93645}*{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,sans-serif}main{max-width:1120px;margin:auto;padding:34px 24px 60px}
+    header{display:flex;gap:20px;align-items:center;justify-content:space-between;margin-bottom:32px}.brand{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:750;letter-spacing:-.7px}.mark{width:36px;height:36px;background:#193b36;border-radius:10px;color:white;display:grid;place-items:center;font-weight:900}h1{font-size:36px;letter-spacing:-1.5px;line-height:1.15;margin:6px 0 10px}p{margin:5px 0 12px}.muted,small{color:var(--muted)}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}.metric{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:17px 20px}.metric b{display:block;font-size:29px;letter-spacing:-1px}.filters{display:flex;gap:10px;align-items:center;margin:22px 0 14px;flex-wrap:wrap}input,select{font:inherit;border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:white;color:var(--ink)}input{flex:1;min-width:180px}.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.job{padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--line)}.job-top{display:flex;justify-content:space-between;gap:12px}.company{color:var(--muted);font-size:13px;margin:0 0 4px}h2{margin:0 0 8px;font-size:20px;letter-spacing:-.55px;line-height:1.27}.score{text-align:right;white-space:nowrap}.score b{font-size:30px;line-height:1;color:var(--green)}.score small{display:block;font-size:11px}.chip{display:inline-block;border-radius:6px;background:#edf0f3;padding:3px 8px;margin:3px 5px 3px 0;font-size:12px;line-height:1.4}.chip.ready_for_review{background:#e2f4e9;color:#17633e}.chip.review,.chip.warn{background:#fff1d9;color:#835516}.chip.blocked{background:#fbe5e8;color:var(--red)}.meter{height:5px;border-radius:9px;background:#e9eeed;overflow:hidden;margin:10px 0}.meter i{display:block;background:#34846c;height:100%}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}a{color:var(--green);font-weight:600;text-decoration:none}a:hover{text-decoration:underline}details{border-top:1px solid var(--line);margin-top:14px;padding-top:11px}summary{cursor:pointer;font-weight:600}h3{font-size:14px;margin:17px 0 5px}ul{padding-left:20px;margin:6px 0}li{margin:5px 0}pre{white-space:pre-wrap;font:inherit;background:#f6f7f9;border-radius:8px;padding:12px;overflow-wrap:anywhere}code{font-size:11px;overflow-wrap:anywhere}.hash{display:block;background:#f6f7f9;padding:8px;border-radius:5px}footer{margin-top:30px;color:var(--muted);font-size:13px}@media(max-width:760px){.jobs{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}header{align-items:start}h1{font-size:29px}}
+    </style></head><body><main><header><div class="brand"><span class="mark">R</span>RoleProof</div><span class="muted">Local workspace · v0.1</span></header>
+    <h1>Your shortlist, backed by evidence.</h1><p class="muted">Review fit, eligibility, portfolio proof and application drafts. Scores are heuristics, not ATS results.</p>
+    <section class="metrics"><div class="metric"><span class="muted">Tracked</span><b>4</b></div><div class="metric"><span class="muted">Ready for review</span><b>1</b></div><div class="metric"><span class="muted">Blocked</span><b>1</b></div><div class="metric"><span class="muted">Ever submitted</span><b>0</b></div></section>
+    <div class="filters"><input id="search" placeholder="Search role, company or location" aria-label="Search job cards"><select id="decision" aria-label="Filter decision"><option value="">All decisions</option><option value="ready_for_review">Ready for review</option><option value="review">Needs review</option><option value="blocked">Blocked</option></select><select id="stage" aria-label="Filter application stage"><option value="">All application stages</option><option value="discovered">Discovered</option><option value="approved">Approved</option><option value="submitted">Submitted</option><option value="interview">Interview</option><option value="rejected">Rejected</option><option value="offer">Offer</option><option value="withdrawn">Withdrawn</option></select><span id="count" class="muted">4 shown</span></div>
+    <section class="jobs"><article class="job" data-status="ready_for_review" data-stage="discovered" data-search="motion designer northstar studio (fictional) singapore">
+        <div class="job-top"><div><p class="company">Northstar Studio (fictional) · Singapore</p><h2>Motion Designer</h2></div>
+        <div class="score"><b>100</b><small>/100 coverage</small></div></div>
+        <div class="tags"><span class="chip ready_for_review">ready for review</span><span class="chip">discovered</span><span class="chip">Visa: explicit yes</span><span class="chip">demo</span></div>
+        <div class="meter"><i style="width:100%"></i></div>
+        <p class="muted">Posting date: 2026-12-20 (published) · Observed 2026-12-21</p>
+        <div class="actions"><a href="https://example.com/careers/northstar-motion" rel="noopener noreferrer" target="_blank">Open original posting ↗</a><span class="muted">ID <code>56d0f258c93a319f</code></span></div>
+        <details><summary>Evidence and decision notes</summary>
+        <h3>Work authorization wording</h3><ul><li>We offer visa sponsorship.</li></ul>
+        <h3>Relocation mentions</h3><ul><li>Relocation assistance is available.</li></ul>
+        <p class="muted">Posting wording only; not legal eligibility or a guarantee. Relocation is not sponsorship.</p><h3>Review and blockers</h3><ul><li>No automated blockers or review flags.</li></ul>
+        <h3>Requirement coverage (explicit)</h3><ul><li><strong>After Effects</strong> <code>E001</code></li><li><strong>Storyboarding</strong> <code>E001</code></li><li><strong>Blender</strong> <code>E003</code></li></ul><h3>Unproven requirements</h3><span class="muted">None identified</span>
+        <h3>Relevant portfolio</h3><ul><li><a href="https://example.com/portfolio/motion-study" rel="noopener noreferrer" target="_blank">Built a 3D motion study in Blender.</a> <span class="muted">Blender</span></li></ul>
+        <h3>Draft candidate claims</h3><ul><li>Designed animated explainer videos using After Effects and storyboards. <code>E001</code> </li><li>Built a 3D motion study in Blender. <code>E003</code> <a href="https://example.com/portfolio/motion-study" rel="noopener noreferrer" target="_blank">Evidence link</a></li></ul>
+        <h3>Cover note draft</h3><pre>Dear hiring team,
+
+I am interested in the Motion Designer role at Northstar Studio (fictional).
+
+Relevant work from my background:
+- Designed animated explainer videos using After Effects and storyboards.
+- Built a 3D motion study in Blender.
+
+Thank you for considering my application.
+
+Alex Example</pre>
+        <h3>Research checklist</h3><ul><li>Confirm the original posting is still accepting applications.</li><li>Read the company careers and team pages before writing outreach.</li><li>Find the publicly listed hiring manager, team lead, or recruiter; verify the role and organization before contacting them.</li><li>Ask for a referral only after confirming the role is relevant.</li></ul><h3>Interview evidence prompts</h3><ul><li><code>E003</code> Explain the brief, your contribution, decisions, trade-offs, and actual outcome.</li><li><code>E001</code> Prepare a concrete example demonstrating After Effects.</li></ul>
+        <h3>Quality gate: PASS</h3><ul><li>Confirmed evidence and exact rendering verified.</li></ul>
+        <p class="muted">Review hash</p><code class="hash">b25bdbbb1186dc580d07d46cdc921ee3f974d5403024b5dfa94db5d6f367e408</code>
+        </details></article><article class="job" data-status="review" data-stage="discovered" data-search="motion designer glassworks (fictional) amsterdam, netherlands">
+        <div class="job-top"><div><p class="company">Glassworks (fictional) · Amsterdam, Netherlands</p><h2>Motion Designer</h2></div>
+        <div class="score"><b>100</b><small>/100 coverage</small></div></div>
+        <div class="tags"><span class="chip review">review</span><span class="chip">discovered</span><span class="chip">Visa: conflicting</span><span class="chip">demo</span></div>
+        <div class="meter"><i style="width:100%"></i></div>
+        <p class="muted">Posting date: Unknown (unknown) · Observed 2026-12-21</p>
+        <div class="actions"><a href="https://example.com/careers/glassworks-motion" rel="noopener noreferrer" target="_blank">Open original posting ↗</a><span class="muted">ID <code>0a1710f9f71f4d13</code></span></div>
+        <details><summary>Evidence and decision notes</summary>
+        <h3>Work authorization wording</h3><ul><li>Some roles: no sponsorship.</li><li>We provide visa sponsorship.</li></ul>
+        <h3>Relocation mentions</h3><ul><li>No recognized relocation wording.</li></ul>
+        <p class="muted">Posting wording only; not legal eligibility or a guarantee. Relocation is not sponsorship.</p><h3>Review and blockers</h3><ul><li>Original posting date unknown</li><li>Work authorization unresolved: verify with employer</li></ul>
+        <h3>Requirement coverage (explicit)</h3><ul><li><strong>After Effects</strong> <code>E001</code></li><li><strong>Motion Graphics</strong> <code>E001</code></li></ul><h3>Unproven requirements</h3><span class="muted">None identified</span>
+        <h3>Relevant portfolio</h3><ul><li>No confirmed matching portfolio projects.</li></ul>
+        <h3>Draft candidate claims</h3><ul><li>Designed animated explainer videos using After Effects and storyboards. <code>E001</code> </li></ul>
+        <h3>Cover note draft</h3><pre>Dear hiring team,
+
+I am interested in the Motion Designer role at Glassworks (fictional).
+
+Relevant work from my background:
+- Designed animated explainer videos using After Effects and storyboards.
+
+Thank you for considering my application.
+
+Alex Example</pre>
+        <h3>Research checklist</h3><ul><li>Confirm the original posting is still accepting applications.</li><li>Ask whether this exact role supports the work authorization you require; don&#x27;t infer it from relocation benefits.</li><li>Read the company careers and team pages before writing outreach.</li><li>Find the publicly listed hiring manager, team lead, or recruiter; verify the role and organization before contacting them.</li><li>Ask for a referral only after confirming the role is relevant.</li></ul><h3>Interview evidence prompts</h3><ul><li><code>E001</code> Prepare a concrete example demonstrating After Effects.</li></ul>
+        <h3>Quality gate: PASS</h3><ul><li>Confirmed evidence and exact rendering verified.</li></ul>
+        <p class="muted">Review hash</p><code class="hash">bdd67c6f60ad31cab4cd0fe53d513025a526f97abadf3878cf0cb563b7b7b6e0</code>
+        </details></article><article class="job" data-status="review" data-stage="discovered" data-search="video editor signal media (fictional) remote">
+        <div class="job-top"><div><p class="company">Signal Media (fictional) · Remote</p><h2>Video Editor</h2></div>
+        <div class="score"><b>60</b><small>/100 coverage</small></div></div>
+        <div class="tags"><span class="chip review">review</span><span class="chip">discovered</span><span class="chip">Visa: unknown</span><span class="chip">demo</span></div>
+        <div class="meter"><i style="width:60%"></i></div>
+        <p class="muted">Posting date: Unknown (unknown) · Observed 2026-12-21</p>
+        <div class="actions"><a href="https://example.com/careers/signal-video" rel="noopener noreferrer" target="_blank">Open original posting ↗</a><span class="muted">ID <code>2a5d7f724dae8e4e</code></span></div>
+        <details><summary>Evidence and decision notes</summary>
+        <h3>Work authorization wording</h3><ul><li>No recognized explicit wording. Ask the employer.</li></ul>
+        <h3>Relocation mentions</h3><ul><li>Relocation support may be available.</li></ul>
+        <p class="muted">Posting wording only; not legal eligibility or a guarantee. Relocation is not sponsorship.</p><h3>Review and blockers</h3><ul><li>Remote location eligibility not established</li><li>Original posting date unknown</li><li>Work authorization unresolved: verify with employer</li></ul>
+        <h3>Requirement coverage (explicit)</h3><ul><li><strong>Premiere Pro</strong> <code>E002</code></li></ul><h3>Unproven requirements</h3><span class="chip warn">DaVinci Resolve</span>
+        <h3>Relevant portfolio</h3><ul><li><a href="https://example.com/portfolio/product-film" rel="noopener noreferrer" target="_blank">Edited a fictional product launch film in Premiere Pro.</a> <span class="muted">Premiere Pro</span></li></ul>
+        <h3>Draft candidate claims</h3><ul><li>Edited a fictional product launch film in Premiere Pro. <code>E002</code> <a href="https://example.com/portfolio/product-film" rel="noopener noreferrer" target="_blank">Evidence link</a></li></ul>
+        <h3>Cover note draft</h3><pre>Dear hiring team,
+
+I am interested in the Video Editor role at Signal Media (fictional).
+
+Relevant work from my background:
+- Edited a fictional product launch film in Premiere Pro.
+
+Thank you for considering my application.
+
+Alex Example</pre>
+        <h3>Research checklist</h3><ul><li>Confirm the original posting is still accepting applications.</li><li>Ask whether this exact role supports the work authorization you require; don&#x27;t infer it from relocation benefits.</li><li>Read the company careers and team pages before writing outreach.</li><li>Find the publicly listed hiring manager, team lead, or recruiter; verify the role and organization before contacting them.</li><li>Ask for a referral only after confirming the role is relevant.</li><li>Check whether the listed gaps are mandatory: DaVinci Resolve.</li></ul><h3>Interview evidence prompts</h3><ul><li><code>E002</code> Explain the brief, your contribution, decisions, trade-offs, and actual outcome.</li></ul>
+        <h3>Quality gate: PASS</h3><ul><li>Confirmed evidence and exact rendering verified.</li></ul>
+        <p class="muted">Review hash</p><code class="hash">e1485b16a66c3288eadbb60dc1caf3baa81ca11683ed43a228e74e2442253515</code>
+        </details></article><article class="job" data-status="blocked" data-stage="discovered" data-search="multimedia designer form and frame (fictional) berlin, germany">
+        <div class="job-top"><div><p class="company">Form and Frame (fictional) · Berlin, Germany</p><h2>Multimedia Designer</h2></div>
+        <div class="score"><b>80</b><small>/100 coverage</small></div></div>
+        <div class="tags"><span class="chip blocked">blocked</span><span class="chip">discovered</span><span class="chip">Visa: explicit no</span><span class="chip">demo</span></div>
+        <div class="meter"><i style="width:80%"></i></div>
+        <p class="muted">Posting date: Unknown (unknown) · Observed 2026-12-21</p>
+        <div class="actions"><a href="https://example.com/careers/form-frame" rel="noopener noreferrer" target="_blank">Open original posting ↗</a><span class="muted">ID <code>c0d5cafeb4abb0c9</code></span></div>
+        <details><summary>Evidence and decision notes</summary>
+        <h3>Work authorization wording</h3><ul><li>Visa sponsorship is not available.</li></ul>
+        <h3>Relocation mentions</h3><ul><li>No recognized relocation wording.</li></ul>
+        <p class="muted">Posting wording only; not legal eligibility or a guarantee. Relocation is not sponsorship.</p><h3>Review and blockers</h3><ul><li>Posting explicitly rules out sponsorship</li><li>Original posting date unknown</li></ul>
+        <h3>Requirement coverage (explicit)</h3><ul><li><strong>After Effects</strong> <code>E001</code></li><li><strong>Premiere Pro</strong> <code>E002</code></li></ul><h3>Unproven requirements</h3><span class="chip warn">Cinema 4D</span>
+        <h3>Relevant portfolio</h3><ul><li><a href="https://example.com/portfolio/product-film" rel="noopener noreferrer" target="_blank">Edited a fictional product launch film in Premiere Pro.</a> <span class="muted">Premiere Pro</span></li></ul>
+        <h3>Draft candidate claims</h3><ul><li>Designed animated explainer videos using After Effects and storyboards. <code>E001</code> </li><li>Edited a fictional product launch film in Premiere Pro. <code>E002</code> <a href="https://example.com/portfolio/product-film" rel="noopener noreferrer" target="_blank">Evidence link</a></li></ul>
+        <h3>Cover note draft</h3><pre>Dear hiring team,
+
+I am interested in the Multimedia Designer role at Form and Frame (fictional).
+
+Relevant work from my background:
+- Designed animated explainer videos using After Effects and storyboards.
+- Edited a fictional product launch film in Premiere Pro.
+
+Thank you for considering my application.
+
+Alex Example</pre>
+        <h3>Research checklist</h3><ul><li>Confirm the original posting is still accepting applications.</li><li>Ask whether this exact role supports the work authorization you require; don&#x27;t infer it from relocation benefits.</li><li>Read the company careers and team pages before writing outreach.</li><li>Find the publicly listed hiring manager, team lead, or recruiter; verify the role and organization before contacting them.</li><li>Ask for a referral only after confirming the role is relevant.</li><li>Check whether the listed gaps are mandatory: Cinema 4D.</li></ul><h3>Interview evidence prompts</h3><ul><li><code>E002</code> Explain the brief, your contribution, decisions, trade-offs, and actual outcome.</li><li><code>E001</code> Prepare a concrete example demonstrating After Effects.</li></ul>
+        <h3>Quality gate: PASS</h3><ul><li>Confirmed evidence and exact rendering verified.</li></ul>
+        <p class="muted">Review hash</p><code class="hash">9d40a44475533298314b41e58357fb96e5b7a234f28cf67b166180c4b19d7851</code>
+        </details></article></section><footer>Private report generated from your local RoleProof database. Approval and outcome updates are recorded in the CLI. No automated submission.</footer>
+    </main><script>const filters=['search','decision','stage'].map(x=>document.getElementById(x));function apply(){let n=0;document.querySelectorAll('.job').forEach(j=>{const show=j.dataset.search.includes(filters[0].value.toLowerCase())&&(!filters[1].value||j.dataset.status===filters[1].value)&&(!filters[2].value||j.dataset.stage===filters[2].value);j.hidden=!show;if(show)n++});document.getElementById('count').textContent=n+' shown'}filters.forEach(f=>f.addEventListener('input',apply));</script></body></html>

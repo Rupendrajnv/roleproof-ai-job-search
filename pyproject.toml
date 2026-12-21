@@ -5,11 +5,25 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "roleproof"
 version = "0.1.0"
-description = "An evidence-first, local job search and application review workspace."
+description = "Evidence-first AI-assisted job search, visa sponsorship checks, portfolio matching and application tracking."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 dependencies = []
+keywords = ["job-search", "job-search-automation", "ai-job-search", "visa-sponsorship", "portfolio-matching", "job-application-tracker", "self-hosted", "local-ai"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Office/Business",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/Rupendrajnv/roleproof-ai-job-search"
+Repository = "https://github.com/Rupendrajnv/roleproof-ai-job-search"
+Issues = "https://github.com/Rupendrajnv/roleproof-ai-job-search/issues"
+
 
 [project.scripts]
 roleproof = "roleproof.cli:main"
